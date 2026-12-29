@@ -1,6 +1,6 @@
 # 30 Aralık 2026
 
-Çekim günü planı. Tek sayfa: `index.html` (yaklaşık 12 MB, her şey içinde). Kurulum, derleme ya da veritabanı gerekmez.
+Çekim gününün planı. Tek sayfa: `index.html` (yaklaşık 12 MB, her şey içinde). Kurulum, derleme ya da veritabanı gerekmez.
 
 Bu repo her güncellemede yeni sayfayı alır. Aşağıdaki yollardan birini bir kez kur; sonra alan adın kendiliğinden güncellenir. Dosyaları elle değiştirme, sonraki güncelleme üstüne yazar.
 
