@@ -38,5 +38,5 @@ Sitenin klasörü `public_html` değilse yolu değiştir. Alan adında başka bi
 ## Bilmen gerekenler
 
 - Şifre yok, adresi bilen herkes açar. Arama motorlarına kapalıdır.
-- Sayfada yapılan değişiklik yalnız yapan kişide görünür. Plan buradan değişmez.
+- 30aralik.ordek.co'da "Planı kaydet" denince planı herkes görür. Başka bir adreste değişiklik yalnız yapan kişide görünür.
 - Eski hâli görünüyorsa sayfayı yenile (Ctrl + F5).
